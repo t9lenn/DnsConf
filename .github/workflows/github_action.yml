@@ -13,7 +13,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    environment: DNS
+    environment: t9
 
     env:
       DNS: ${{ vars.DNS }}
